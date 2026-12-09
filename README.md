@@ -64,7 +64,3 @@ The included tests cover strict numeric boundaries, case-sensitive string operat
 - Duplicate transaction IDs are rejected after the first occurrence.
 - Rule IDs are sorted lexicographically, matching ascending rule ID order (e.g. R2 precedes R10 lexically; if numeric ordering is required, define that explicitly).
 - The brief does not define a maximum file size or a persistence/retry contract, so this solution loads both inputs in memory and does not retry deterministic parse/validation failures.
-
-## Tools and time
-- Implementation generated with assistance from ChatGPT; review and run tests before submission.
-- Time spent: fill in your actual elapsed time before submitting; do not claim an inaccurate duration.
