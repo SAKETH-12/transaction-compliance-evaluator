@@ -52,12 +52,6 @@ The included tests cover strict numeric boundaries, case-sensitive string operat
 - `in` values are split on commas and trimmed. CSV quoting is delegated to Apache Commons CSV, so quoted comma-separated values are handled.
 - Output is deterministic: transactions preserve input order; breaches sort by rule ID.
 
-## Extension points
-- Add a field in `RuleEvaluator`'s accessor registry and `InputReader.validateField`.
-- Add an operator in `Operator` and its matching branch in `RuleEvaluator`.
-- Add an output adapter (JSON, database, API) without changing domain evaluation.
-- For very large files, replace in-memory loading with streaming/batched ingestion, bounded work queues, metrics, and a dead-letter/quarantine file for rejected transactions.
-
 ## Assumptions / deliberate scope
 - Unknown transaction fields are ignored; all required fields in the brief are mandatory.
 - Amounts cannot be negative.
